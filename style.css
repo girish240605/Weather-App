@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'poppins',sans-serif;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    margin: 0;
+}
+
+/* background video  */
+.wrap{
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    z-index: -1;
+}
+
+video#bgVideo{
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    min-width: 100%;
+    min-height: 100%;
+    width: auto; height: auto;
+    object-fit: cover;
+    pointer-events: none;
+    outline: none;
+}
+
+/* main Content  */
+.container{
+    position: relative;
+    z-index: 1;
+    color: white;
+    padding: 3rem;
+}
